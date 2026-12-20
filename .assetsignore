@@ -1,0 +1,10 @@
+# Arquivos do repositório que não devem ir para o site publicado
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+node_modules
+src
+package.json
+package-lock.json
+README.md
