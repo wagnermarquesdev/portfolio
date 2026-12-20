@@ -1,0 +1,5 @@
+# Cache do Cloudflare Pages: imagens e fontes ficam 30 dias no navegador
+/img/*
+  Cache-Control: public, max-age=2592000
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable

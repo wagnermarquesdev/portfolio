@@ -1,0 +1,14 @@
+{
+  "name": "wagner-marques",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/App.jsx --bundle --minify --outfile=app.js --legal-comments=eof"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.560.0",
+    "@fontsource-variable/plus-jakarta-sans": "^5.2.0",
+    "esbuild": "^0.27.0"
+  }
+}
