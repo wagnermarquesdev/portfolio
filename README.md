@@ -9,7 +9,7 @@ Portfólio de jogos, sistemas web e ferramentas de desenvolvimento. Feito em Rea
 - **Conteúdo** (textos, projetos, imagens e contatos): edite `dados.js` e recarregue a página. Não é preciso compilar nada.
 - **Imagens**: salve em `img/`, de preferência em WebP com até 1600 px de largura, e use o nome do arquivo em `dados.js`.
 - **Visual**: edite `style.css`. O fundo animado fica em `fundo.js`.
-- **Estrutura dos componentes**: edite `src/App.jsx` e gere o `app.js` de novo:
+- **Estrutura dos componentes**: edite `src/App.jsx` e gere o `app.js` de novo: 
 
 ```bash
 npm ci
