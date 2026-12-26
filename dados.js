@@ -2,26 +2,29 @@
 window.portfolio = {
   nome: "Wagner Marques",
   foto: "perfil.webp",
-  cargo: "Desenvolvedor Full-Stack & Unity",
-  local: "Rio Grande do Sul, Brasil",
-  disponibilidade: "Disponível para freelas e estágio",
-  bio: "Sou desenvolvedor full-stack, UX/UI designer, web designer e game designer. Crio jogos, sistemas web e interfaces, da experiência de quem usa até o código que roda por trás.",
+  cargo: "Desenvolvedor Full-Stack Júnior",
+  local: "Alvorada, Rio Grande do Sul",
+  disponibilidade: "Disponível para vaga júnior, estágio e freelas",
+  bio: "Desenvolvo aplicações web completas, da interface em React à API em Node.js com PostgreSQL, com testes automatizados. Também crio jogos e ferramentas para desenvolvedores.",
   contato: {
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/wagnermdev/",
     github: "https://github.com/wagnermarquesdev",
     instagram: "https://www.instagram.com/wagnermarquesdev/",
     whatsapp: "5551985930040",
-    email: "",
+    email: "negocios.wagnermarques@gmail.com",
+    curriculo: "Wagner-Marques-Curriculo.pdf",
     itchio: "",
   },
   sobre: [
-    "Estudo Engenharia de Software na Anhanguera desde 2022. Trabalho como freelancer com desenvolvimento web, design e arte 3D. Minha experiência em suporte técnico me ensinou a olhar para o software do ponto de vista de quem vai usá-lo.",
+    "Estudo programação desde 2014 e curso Engenharia de Software na Anhanguera desde 2022. Desde 2021 trabalho como freelancer com interfaces web, modelos 3D, SEO e suporte técnico de software e hardware. O suporte me ensinou a olhar para o software do ponto de vista de quem vai usá-lo.",
     "Começo pela parte que dá para testar. Em um jogo, experimento a mecânica antes da arte final. Em uma ferramenta, monto primeiro a tela que resolve o problema e acompanho como as pessoas usam cada função.",
     "Nos projetos autorais, cuido do conceito e do desenvolvimento. Em Sculkito’s Field, parte dos recursos visuais foi criada com auxílio de IA sob minha direção de arte.",
   ],
   habilidades: {
-    Linguagens: "C#, C++, TypeScript, JavaScript, Python, Lua e HTML/CSS",
-    Ferramentas: "Unity 6, PixiJS, Tauri, Node.js, Blockbench, Blender e Maya",
+    "Front-end": "React, TypeScript, JavaScript, HTML, CSS e Tailwind CSS",
+    "Back-end": "Node.js, Fastify, APIs REST, JWT, PostgreSQL e Python",
+    "Testes e ferramentas": "Vitest, Git, GitHub, Vite, Electron e Tauri",
+    "Jogos e 3D": "C#, C++, Lua, Unity, Godot, Unreal Engine, PixiJS, Blender e Blockbench",
     Idiomas: "Português nativo, inglês avançado e espanhol intermediário",
   },
   projetos: [
@@ -82,20 +85,41 @@ window.portfolio = {
       grupo: ["Web", "Ferramentas"],
       estado: "Código aberto",
       tipo: "Full-stack",
-      tags: ["React", "TypeScript", "Fastify", "PostgreSQL", "Electron"],
+      tags: ["React", "TypeScript", "Fastify", "PostgreSQL", "Vitest", "Electron"],
       repo: "https://github.com/wagnermarquesdev/crimsonfinance",
       resumo:
-        "Gerenciador de gastos com faturas do cartão, compras parceladas e gráficos. Funciona offline no navegador e sincroniza com uma API própria em Node, Fastify e PostgreSQL, com login por JWT e testes automáticos.",
+        "Gerenciador de gastos com faturas do cartão, compras parceladas e gráficos. Funciona offline no navegador e sincroniza com uma API própria em Node, Fastify e PostgreSQL, com login por JWT, documentação Swagger e testes automáticos.",
       detalhes: [
         "Rendas e gastos por método de pagamento (débito, crédito, dinheiro e Pix), compras parceladas de 2x a 24x e faturas com dia de fechamento configurável. O saldo só desconta o crédito quando a fatura é paga.",
         "Os dados ficam no navegador com IndexedDB (Dexie). A conta na nuvem é opcional e sincroniza pela API, com detecção de conflito entre dispositivos e exclusão de conta conforme a LGPD.",
-        "Valores guardados em centavos inteiros para evitar erros de arredondamento, 33 testes (app e API) rodando no GitHub Actions a cada push e versão desktop para Windows com Electron.",
+        "Valores guardados em centavos inteiros para evitar erros de arredondamento, 33 testes em Vitest (app e API) rodando no GitHub Actions a cada push e versão desktop para Windows com Electron.",
       ],
       fotos: [
         ["finance-painel.webp", "Painel com saldo, crédito pendente, lançamento rápido e gráficos por categoria e por método de pagamento"],
         ["finance-lancamentos.webp", "Lançamentos do mês com filtro, edição e exclusão"],
         ["finance-credito.webp", "Faturas do cartão em aberto, com as compras de cada uma e o botão para marcar como paga"],
         ["finance-config.webp", "Configurações de categorias, dia de fechamento do cartão, backup em JSON e reset protegido"],
+      ],
+    },
+    {
+      id: "hub",
+      nome: "Crimson Hub",
+      grupo: ["Ferramentas"],
+      estado: "Código aberto",
+      repo: "https://github.com/wagnermarquesdev/crimson-hub",
+      tipo: "App desktop",
+      tags: ["Tauri", "Rust", "React", "TypeScript", "SQLite"],
+      resumo:
+        "Um app desktop que reúne todos os meus projetos num só lugar. Ele encontra as pastas, mostra o estado do Git, roda builds e guarda tarefas e notas de cada projeto.",
+      detalhes: [
+        "O backend em Rust vigia as pastas em tempo real e reconhece mais de 15 tipos de projeto, como Unity, Godot, Unreal, Node, React e Python. Nada entra no Hub sem aprovação, e o Gemini pode sugerir nome, descrição e tags.",
+        "Pelo app dá para ver o diff, fazer commit, baixar e enviar com Git, rodar builds com saída ao vivo, criar projetos por modelo, mover entre discos, fazer backup em .zip e mandar para a Lixeira.",
+        "Segurança desde o início: a interface envia só o id do projeto, e o caminho vem do banco SQLite. As permissões do Tauri se limitam ao seletor de pastas, e a chave da IA fica no Gerenciador de Credenciais do Windows. O GitHub Actions roda os 35 testes em Rust e gera o instalador.",
+      ],
+      fotos: [
+        ["hub-projeto.webp", "Projetos reais organizados por estágio, com descrição e notas do site de uma padaria"],
+        ["hub-novo.webp", "Criação de projeto por modelo (site, API em Node, Python, Rust ou jogo em Godot 4), já com repositório Git"],
+        ["hub-inicio.webp", "Primeira abertura do app instalado: escolha das pastas vigiadas"],
       ],
     },
     {
@@ -125,9 +149,9 @@ window.portfolio = {
       estado: "Publicado",
       site: "https://vitrine.crimsongenesis.com.br/",
       tipo: "Automação",
-      tags: ["APIs", "Gemini", "Telegram"],
+      tags: ["Python", "API da Shopee", "Gemini", "Telegram"],
       resumo:
-        "Criei o Mais uma compra, uma vitrine de ofertas que se atualiza sozinha. O sistema roda no meu próprio PC, sem servidor pago, coleta os produtos mais vendidos, filtra com IA e publica no site e no Telegram.",
+        "Criei o Mais uma compra, uma vitrine de ofertas que se atualiza sozinha. A automação em Python roda no meu próprio PC, sem servidor pago, coleta os produtos mais vendidos, filtra com IA e publica no site e no Telegram.",
       etapas: [
         [
           "Coleta",

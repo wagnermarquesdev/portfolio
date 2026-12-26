@@ -1257,3 +1257,6 @@ body:has(dialog[open]) {
   position: relative;
   z-index: 1;
 }
+.links a.linkedin:hover { color: #4ea1ff; border-color: #0a66c2; }
+.links a.email svg { fill: none; stroke: currentColor; }
+.links a.email:hover { color: #ffffff; }

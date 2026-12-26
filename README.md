@@ -2,7 +2,7 @@
 
 Site: https://portfolio.crimsongenesis.com.br/
 
-Portfólio de jogos, sistemas web e ferramentas de desenvolvimento. Feito em React, sem servidor: é um site estático publicado no Cloudflare Pages.
+Portfólio de jogos, sistemas web e ferramentas de desenvolvimento. Feito em React, sem servidor: é um site estático publicado no Cloudflare Workers, configurado em `wrangler.jsonc`.
 
 ## Como editar
 
@@ -16,7 +16,7 @@ npm ci
 npm run build
 ```
 
-Cada `git push` na branch `main` publica o site automaticamente.
+Cada envio (push) para a branch `main` publica o site automaticamente. Arquivos listados em `.assetsignore` ficam no repositório, mas não vão para o site.
 
 ## Créditos
 
