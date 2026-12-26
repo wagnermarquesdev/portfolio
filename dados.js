@@ -18,7 +18,7 @@ window.portfolio = {
   sobre: [
     "Estudo programação desde 2014 e curso Engenharia de Software na Anhanguera desde 2022. Desde 2021 trabalho como freelancer com interfaces web, modelos 3D, SEO e suporte técnico de software e hardware. O suporte me ensinou a olhar para o software do ponto de vista de quem vai usá-lo.",
     "Começo pela parte que dá para testar. Em um jogo, experimento a mecânica antes da arte final. Em uma ferramenta, monto primeiro a tela que resolve o problema e acompanho como as pessoas usam cada função.",
-    "Nos projetos autorais, cuido do conceito e do desenvolvimento. Em Sculkito’s Field, parte dos recursos visuais foi criada com auxílio de IA sob minha direção de arte.",
+    "Nos projetos autorais, cuido do conceito, desenvolvimento e direção de arte.",
   ],
   habilidades: {
     "Front-end": "React, TypeScript, JavaScript, HTML, CSS e Tailwind CSS",
@@ -51,6 +51,31 @@ window.portfolio = {
         ["ct-humano.webp", "Criação de personagem · Humano"],
         ["ct-elfo.webp", "Criação de personagem · Elfo"],
         ["ct-vampiro.webp", "Criação de personagem · Vampiro"],
+      ],
+    },
+    {
+      id: "exp0a55",
+      nome: "EXP0A55",
+      grupo: ["Jogos"],
+      estado: "Beta jogável",
+      tipo: "Terror em primeira pessoa",
+      tags: ["Godot 4", "GDScript", "Áudio 3D", "Game design", "WebAssembly"],
+      resumo:
+        "Trancado num sanatório abandonado, com a perna ferida e uma lanterna fraca, o jogador precisa de três chaves para sair. Roda direto no navegador. Jogue de fone.",
+      links: [["Jogar agora", "exp0a55/"]],
+      detalhes: [
+        "Seis criaturas, cada uma com uma regra de sobrevivência diferente. Um diretor de tensão decide a hora de cada susto pelo que o jogador faz, e nenhum golpe é sorteio: todos podem ser evitados.",
+        "O som guia o jogo. Cada voz é posicionada em 3D e chega abafada quando há uma parede no meio ou quando vem de trás. Não há barra de vida: o ferimento aparece na visão, no passo e na respiração.",
+        "Uma única grade gera as paredes, a colisão e a linha de visão, sem motor de física. A versão web foi compactada para baixar cerca de 23 MB.",
+        "Concepção, game design, direção e vozes de Wagner Marques. Contém sustos, gritos, sangue e clarões. © Wagner Marques · Crimson Genesis Studio.",
+      ],
+      fotos: [
+        ["exp-capa.webp", "O homem de capa no corredor central"],
+        ["exp-porta.webp", "Alguém espreita atrás do batente"],
+        ["exp-janela.webp", "Quem bate na janela"],
+        ["exp-cadeiras.webp", "As cadeiras viram quando ninguém olha"],
+        ["exp-enfermaria.webp", "Enfermaria"],
+        ["exp-cadeados.webp", "Três cadeados, três chaves"],
       ],
     },
     {

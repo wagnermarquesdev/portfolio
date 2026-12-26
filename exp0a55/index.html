@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>EXP0A55</title>
+<meta property="og:title" content="EXP0A55">
+<meta property="og:description" content="Terror em primeira pessoa no navegador. Jogue de fone. Não olhe.">
+<meta property="og:image" content="https://portfolio.crimsongenesis.com.br/exp0a55/capa.jpg">
+<meta name="description" content="Jogo de terror em primeira pessoa feito no Godot. O jogador está trancado num sanatório abandonado, no escuro, com uma perna ferida e uma lanterna fraca; precisa achar a chave e voltar à porta. Seis criaturas, sustos, som 3D, use fones.">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1">
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+html,body{margin:0;height:100%;background:#000;color:#8d867a;font:17px/1.6 "Courier New",Courier,monospace;overflow:hidden;touch-action:none}
+canvas{display:block;outline:none}
+.jogo canvas,.jogo{cursor:none!important}
+#carga{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:center;padding:0 7vw;background:#000;transition:opacity .8s}
+#carga b{font-size:clamp(40px,8vw,96px);font-weight:400;color:#ccc2a8;line-height:1.1}
+#trilho{width:min(320px,70vw);height:2px;background:#26221d;margin:28px 0 14px}
+#barra{height:100%;width:0;background:#9e1a12}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0">Seu navegador não suporta canvas.</canvas>
+<div id="carga"><b>EXP0A55</b><div id="trilho"><div id="barra"></div></div><span id="msg">Carregando. Coloque os fones.</span></div>
+<script>
+{ // o motor vai compactado em motor.bin: baixa 4x menos e respeita o limite de 25 MB por arquivo da hospedagem
+const f0 = window.fetch;
+window.fetch = async (u, o) => {
+  if (!String(u && u.url || u).split('?')[0].endsWith('index.wasm')) return f0(u, o);
+  const r = await f0('motor.bin');
+  if (!r.ok) throw new Error('falha ao baixar o motor (' + r.status + ')');
+  return new Response(r.body.pipeThrough(new DecompressionStream('gzip')), { headers: { 'content-type': 'application/wasm' } });
+};
+}
+</script>
+<script src="index.js"></script>
+<script>
+{
+const cfg = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13563608,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4}, carga = document.getElementById('carga'), barra = document.getElementById('barra'), msg = document.getElementById('msg');
+const falha = t => { msg.textContent = t; };
+const falta = Engine.getMissingFeatures({ threads: false });
+if (falta.length) falha('Este navegador não roda o jogo. Falta: ' + falta.join(', '));
+else new Engine(cfg).startGame({ onProgress(a, b) { if (b > 0) barra.style.width = Math.min(100, a / b * 100) + '%'; } })
+  .then(() => { carga.style.opacity = 0; setTimeout(() => carga.remove(), 900); document.getElementById('canvas').focus(); })
+  .catch(e => falha('O jogo não abriu: ' + (e && e.message || e)));
+}
+</script>
+</body>
+</html>
+
