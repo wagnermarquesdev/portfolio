@@ -334,7 +334,6 @@ function App() {
           <nav>
             {[
               ["Projetos", BriefcaseBusiness],
-              ["Laboratório", FlaskConical],
               ["Sobre", UserRound],
             ].map(([s, I]) => (
               <button
