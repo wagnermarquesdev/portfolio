@@ -57,16 +57,16 @@ window.portfolio = {
       id: "exp0a55",
       nome: "EXP0A55",
       grupo: ["Jogos"],
-      estado: "Beta jogável",
+      estado: "v1.0.0",
       tipo: "Terror em primeira pessoa",
       tags: ["Godot 4", "GDScript", "Áudio 3D", "Game design", "WebAssembly"],
       resumo:
-        "Trancado num sanatório abandonado, com a perna ferida e uma lanterna fraca, o jogador precisa de três chaves para sair. Roda direto no navegador. Jogue de fone.",
+        "Com a perna ferida e uma lanterna fraca, o jogador tenta escapar de um sanatório, um hospital, um necrotério, um cemitério e uma floresta. Dois finais. Roda direto no navegador. Jogue de fone.",
       links: [["Jogar agora", "exp0a55/"]],
       detalhes: [
-        "Seis criaturas, cada uma com uma regra de sobrevivência diferente. Um diretor de tensão decide a hora de cada susto pelo que o jogador faz, e nenhum golpe é sorteio: todos podem ser evitados.",
+        "Cinco fases, um epílogo e nove criaturas, oito delas animadas por ossos, cada uma com sua regra de sobrevivência: uma só anda quando ninguém olha, outra só avança quando é vista, outra é cega e caça pelo som. Um diretor de tensão decide a hora de cada susto pelo que o jogador faz.",
         "O som guia o jogo. Cada voz é posicionada em 3D e chega abafada quando há uma parede no meio ou quando vem de trás. Não há barra de vida: o ferimento aparece na visão, no passo e na respiração.",
-        "Uma única grade gera as paredes, a colisão e a linha de visão, sem motor de física. A versão web foi compactada para baixar cerca de 23 MB.",
+        "Uma única grade gera as paredes, a colisão e a linha de visão, sem motor de física. A versão web foi compactada para baixar cerca de 30 MB.",
         "Concepção, game design, direção e vozes de Wagner Marques. Contém sustos, gritos, sangue e clarões. © Wagner Marques · Crimson Genesis Studio.",
       ],
       fotos: [
@@ -76,6 +76,11 @@ window.portfolio = {
         ["exp-cadeiras.webp", "As cadeiras viram quando ninguém olha"],
         ["exp-enfermaria.webp", "Enfermaria"],
         ["exp-cadeados.webp", "Três cadeados, três chaves"],
+        ["exp-hospital.webp", "Hospital: ele só anda quando você não olha"],
+        ["exp-necroterio.webp", "Necrotério: ela só avança quando você olha"],
+        ["exp-cadeado.webp", "Cemitério: o cadeado dos seis túmulos"],
+        ["exp-floresta.webp", "Floresta: a fera é cega. Fique parado"],
+        ["exp-telefone.webp", "O telefone na estrada"],
       ],
     },
     {
